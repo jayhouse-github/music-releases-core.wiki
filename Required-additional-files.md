@@ -1,0 +1,2 @@
+
+To run this project's api or console app you need to have access to amazon's api. Then add a passes.json file to each project with your credentials using the setting names from the startup.cs file in the api project.
